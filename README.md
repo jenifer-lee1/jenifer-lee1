@@ -67,21 +67,6 @@ Sou estudante de **Engenharia de Software** e estagiária de TI. Tenho interesse
 
 <sub>Também: MariaDB, SQL, modelagem de banco de dados e bancos relacionais.</sub>
 
----
-
-## 📊 Estatísticas do GitHub
-
-<table width="100%" cellspacing="30">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=jenifer-lee2&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=222222&text_color=555555&icon_color=222222&include_all_commits=true" width="100%" alt="Estatísticas do GitHub"/>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jenifer-lee2&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=222222&text_color=555555" width="100%" alt="Linguagens mais utilizadas"/>
-    </td>
-  </tr>
-</table>
-
 ## 🔥 Sequência de contribuições
 
 <div align="center">
